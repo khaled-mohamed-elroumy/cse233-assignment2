@@ -1,0 +1,19 @@
+1. process creation Using fork():
+the fork() system call creates a new process . the child get pid 0 and the parent get the child's PID . if the fork fails , it returns -1.
+
+2. starting processes in background :
+using & runs a command in the background such as : sleep 300  
+
+3.stopping process:
+to find the pid use: ps aux | grep sleep
+to stop the process: kill<PID>
+
+4.pausing and resuming :
+pause with kill -STOP <PID>
+resume with kill -CONT <PID>
+
+5. role of the linker :
+the linker combines multiple compiled files into a single executable and resolves function reference (like hello() in file2.c using file1.c).
+
+6. role of loader :
+the loader loads programs into memory and links dynamic libraries when running. 
